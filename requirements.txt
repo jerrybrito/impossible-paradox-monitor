@@ -1,0 +1,2 @@
+# Requires: meta-maybe
+# (Not available on PyPI)
